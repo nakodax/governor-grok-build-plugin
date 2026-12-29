@@ -1,0 +1,32 @@
+{
+  "name": "nakodax-governor",
+  "displayName": "NakodaX Governor",
+  "version": "0.1.0",
+  "description": "Checks Grok Build prompts against your organization's rules, scans tool calls and replies for personal data and secrets, and keeps a record as evidence.",
+  "author": {
+    "name": "GovernorAI.studio",
+    "email": "support@governorai.studio"
+  },
+  "homepage": "https://governorai.studio",
+  "repository": "https://github.com/nakodax/governor-grok-build-plugin",
+  "license": "MIT",
+  "keywords": [
+    "nakodax",
+    "governor",
+    "ai-governance",
+    "ai-security",
+    "ai-compliance",
+    "compliance",
+    "audit-log",
+    "pii-detection",
+    "secrets-detection",
+    "data-loss-prevention",
+    "gdpr",
+    "hipaa",
+    "finra",
+    "dpdp",
+    "grok-build",
+    "cursor"
+  ],
+  "logo": "assets/icon.png"
+}

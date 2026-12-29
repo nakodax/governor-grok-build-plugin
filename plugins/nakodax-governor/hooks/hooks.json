@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "hooks": {
+    "sessionStart": [
+      {
+        "command": "node ./scripts/session-start.mjs",
+        "timeout": 10
+      }
+    ],
+    "beforeSubmitPrompt": [
+      {
+        "command": "node ./scripts/prompt-hook.mjs",
+        "timeout": 10
+      }
+    ],
+    "postToolUse": [
+      {
+        "command": "node ./scripts/tool-hook.mjs",
+        "timeout": 10
+      }
+    ],
+    "postToolUseFailure": [
+      {
+        "command": "node ./scripts/tool-hook.mjs",
+        "timeout": 10
+      }
+    ],
+    "afterAgentResponse": [
+      {
+        "command": "node ./scripts/reply-hook.mjs",
+        "timeout": 10
+      }
+    ]
+  }
+}

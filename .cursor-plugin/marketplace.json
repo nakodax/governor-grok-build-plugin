@@ -1,0 +1,17 @@
+{
+  "name": "nakodax",
+  "owner": {
+    "name": "GovernorAI.studio",
+    "email": "support@governorai.studio"
+  },
+  "metadata": {
+    "description": "Governor for Grok Build: compliance checks and audit records for AI work."
+  },
+  "plugins": [
+    {
+      "name": "nakodax-governor",
+      "source": "plugins/nakodax-governor",
+      "description": "Checks Grok Build prompts against your organization's rules, scans tool calls and replies for personal data and secrets, and keeps a record as evidence."
+    }
+  ]
+}
